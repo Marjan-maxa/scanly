@@ -14,7 +14,7 @@
 
 | Scanner Screen | Scan Result | Scan History |
 |:---:|:---:|:---:|
-| <img src="lib/scanly/screenshoots/scanner.jpeg" width="220"> | <img src="lib/scanly/screenshoots/result.jpeg" width="220"> | <img src="lib/scanly/screenshoots/history.jpeg" width="220"> | <img src="lib/scanly/screenshoots/logo.jpeg" width="220">
+| <img src="lib/scanly/screenshoots/scanner.jpeg" width="220"> | <img src="lib/scanly/screenshoots/result.jpeg" width="220"> | <img src="lib/scanly/screenshoots/history.jpeg" width="220"> | <img src="lib/scanly/screenshoots/logo.png" width="220">
 
 ## 📖 About the Project
 
