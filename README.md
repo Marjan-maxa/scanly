@@ -125,9 +125,10 @@ This project is developed for learning and portfolio purposes.
 
 
 
+
 ## 📱 App Screenshots
 
 | Scanner Screen | Scan Result | Scan History |
 |:---:|:---:|:---:|
-| ![Scanner](screenshots/scanner.png) | ![Result](screenshots/result.png) | ![History](screenshots/history.png) |
+| <img src="screenshots/scanner.png" width="220"/> | <img src="screenshots/result.png" width="220"/> | <img src="screenshots/history.png" width="220"/> |
 
