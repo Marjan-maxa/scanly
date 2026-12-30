@@ -121,3 +121,13 @@ This project is developed for learning and portfolio purposes.
 <p align="center">
   Made with ❤️ using Flutter
 </p>
+
+
+
+
+## 📱 App Screenshots
+
+| Scanner Screen | Scan Result | Scan History |
+|:---:|:---:|:---:|
+| ![Scanner](screenshots/scanner.png) | ![Result](screenshots/result.png) | ![History](screenshots/history.png) |
+
