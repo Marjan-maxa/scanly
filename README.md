@@ -4,7 +4,27 @@
   <strong>A Simple, Fast & Modern QR Code Scanner App</strong>
 </p>
 
-Scanly is a modern QR Code Scanner application built with Flutter. It provides a clean user interface and a smooth scanning experience, allowing users to scan QR codes, view results, open website links, and manage their recent scan history.
+<p align="center">
+  A modern QR Code Scanner application built with Flutter, featuring a clean dark UI, fast scanning experience, and local scan history management.
+</p>
+
+---
+
+## 📱 App Screenshots
+
+| Scanner Screen | Scan Result | Scan History |
+|:---:|:---:|:---:|
+| <img src="screenshots/scanner.png" width="220"/> | <img src="screenshots/result.png" width="220"/> | <img src="screenshots/history.png" width="220"/> |
+
+---
+
+## 📖 About the Project
+
+Scanly is a modern QR Code Scanner application developed using Flutter and Dart.
+
+The application allows users to scan QR codes in real time, instantly view scanned information, open website links, copy results, and manage their recent scan history.
+
+Scanly focuses on simplicity, usability, and clean architecture to provide a smooth and organized user experience.
 
 ## ✨ Features
 
@@ -19,39 +39,66 @@ Scanly is a modern QR Code Scanner application built with Flutter. It provides a
 - 🗑️ Delete Individual History Items
 - 🧹 Clear All Scan History
 - 🌙 Modern Dark UI
+- 💾 Local Data Storage
 
 ## 🛠️ Technologies Used
 
-- Flutter
-- Dart
-- Provider – State Management
-- Clean Architecture
-- Mobile Scanner – QR Code Scanning
-- SharedPreferences – Local Data Storage
-- GetIt – Dependency Injection
-- URL Launcher – Opening Website Links
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform UI Development |
+| Dart | Programming Language |
+| Provider | State Management |
+| Clean Architecture | Project Architecture |
+| Mobile Scanner | QR Code Scanning |
+| SharedPreferences | Local Data Storage |
+| GetIt | Dependency Injection |
+| URL Launcher | Opening Website Links |
 
-## 🏗️ Architecture
+## 🏗️ Project Architecture
 
-Scanly follows Clean Architecture principles to maintain separation of concerns and improve code maintainability.
+Scanly follows Clean Architecture principles to maintain separation of concerns, improve maintainability, and organize application logic.
 
 ```text
 lib/
+│
 ├── core/
 │   ├── constants/
 │   ├── di/
 │   └── theme/
 │
 ├── features/
+│   │
 │   ├── scanner/
 │   │   ├── data/
+│   │   │   ├── datasources/
+│   │   │   ├── models/
+│   │   │   └── repositories/
+│   │   │
 │   │   ├── domain/
+│   │   │   ├── entities/
+│   │   │   ├── repositories/
+│   │   │   └── usecases/
+│   │   │
 │   │   └── presentation/
+│   │       ├── providers/
+│   │       ├── screens/
+│   │       └── widgets/
 │   │
 │   └── history/
 │       ├── data/
+│       │   ├── datasources/
+│       │   ├── models/
+│       │   └── repositories/
+│       │
 │       ├── domain/
+│       │   ├── entities/
+│       │   ├── repositories/
+│       │   └── usecases/
+│       │
 │       └── presentation/
+│           ├── providers/
+│           ├── screens/
+│           └── widgets/
 │
 └── main.dart
 ```
@@ -60,43 +107,44 @@ lib/
 
 ### Prerequisites
 
+Before running this project, make sure you have installed:
+
 - Flutter SDK
 - Dart SDK
 - Android Studio or VS Code
+- Android Emulator or Physical Android Device
 
 ### Installation
 
-1. Clone the repository:
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/scanly.git
+git clone https://github.com/Marjan-maxa/scanly.git
 ```
 
-2. Navigate to the project directory:
+**2. Navigate to the project directory**
 
 ```bash
 cd scanly
 ```
 
-3. Install dependencies:
+**3. Install dependencies**
 
 ```bash
 flutter pub get
 ```
 
-4. Run the application:
+**4. Run the application**
 
 ```bash
 flutter run
 ```
 
-## 📱 App Screenshots
+## 🔐 Permissions
 
-<!-- Add your screenshots here -->
+Scanly requires camera permission to scan QR codes.
 
-| Scanner Screen | Scan Result | Scan History |
-|---|---|---|
-| Add Screenshot | Add Screenshot | Add Screenshot |
+Please allow camera access when prompted by your device.
 
 ## 🔮 Future Improvements
 
@@ -121,14 +169,3 @@ This project is developed for learning and portfolio purposes.
 <p align="center">
   Made with ❤️ using Flutter
 </p>
-
-
-
-
-
-## 📱 App Screenshots
-
-| Scanner Screen | Scan Result | Scan History |
-|:---:|:---:|:---:|
-| <img src="screenshots/scanner.png" width="220"/> | <img src="screenshots/result.png" width="220"/> | <img src="screenshots/history.png" width="220"/> |
-
